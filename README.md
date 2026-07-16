@@ -39,10 +39,10 @@ To run the project on your local machine, make sure Node.js is installed, then e
 
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone <https://github.com/Garimajoshi33/3D-Bottle-Project/>
 
 # Open the project folder
-cd <project-folder>
+cd <3D-Bottle-Project>
 
 # Install required packages
 npm install
